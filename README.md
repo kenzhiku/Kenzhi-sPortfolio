@@ -1,2 +1,0 @@
-# Kenzhi-sPortfolio
-For hire
